@@ -1,5 +1,3 @@
-package HW3;
-
 import java.util.Scanner;  // Needed for the Scanner class
 
 public class PizzaManagement {
@@ -186,4 +184,5 @@ public class PizzaManagement {
       System.out.println("Your order will be ready " +
                          "for pickup in 30 minutes.");
    }
+
 }
